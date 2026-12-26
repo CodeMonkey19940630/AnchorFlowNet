@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+
+# The three folders are kept in the repository (through their .gitkeep file),
+# but what is written into them is not: training/evaluation outputs,
+# inference results, local data.
+output/*
+!output/.gitkeep
+example/*
+!example/.gitkeep
+data/*
+!data/.gitkeep
+
+# Slurm logs
+slurm-*.out
+geohard_sensitivity/slurm_logs/
+
+# Build products of the EMD module (compile it locally with setup.py)
+emd_assignment/build/
+emd_assignment/*.egg-info/
+*.so
+*.o
